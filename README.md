@@ -8,6 +8,8 @@
 
 `https://onmunseo.kr/mcp/text`
 
+On 문서 묶음의 한 갈래입니다 · 별과 새 소식은 [본 저장소](https://github.com/on-munseo/on-munseo.github.io)에 모읍니다
+
 </div>
 
 한글(HWP·HWPX·HML)·PDF·워드·엑셀·파워포인트 문서를 받아 글과 표를 마크다운으로 돌려줍니다. 합친 칸·표 안 표는 HTML 표로 주고, 각주·글머리표·문단 번호·굵게까지 살립니다. 꺼내기는 AI(언어 모델) 없이 규칙으로 합니다. 글자 인식(PDF 그림 속 글은 기본으로 가볍게, 스캔·사진은 열쇠로 `ocr: true` 를 켬)처럼 서버 CPU 의 작은 모델을 쓰는 곳도 있지만, 문서를 바깥 AI 회사로 보내지 않습니다.
