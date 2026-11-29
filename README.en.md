@@ -8,6 +8,8 @@ A remote MCP server that extracts text and tables from Korean HWP/HWPX, PDF, Wor
 
 `https://onmunseo.kr/mcp/text`
 
+Part of On Document · stars and release news live in the [main repository](https://github.com/on-munseo/on-munseo.github.io)
+
 </div>
 
 Send a Korean HWP/HWPX/HML, PDF, Word, Excel or PowerPoint file and get its text and tables back as Markdown. Merged cells and nested tables come back as HTML tables; footnotes, bullets, paragraph numbers and bold text are kept. Extraction is rule-based, with no language model. Text recognition uses small models on the server CPU (light OCR of text in PDF images by default; scans and photos with `ocr: true`, key required), but documents are never sent to an outside AI company.
