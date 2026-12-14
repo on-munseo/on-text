@@ -12,6 +12,9 @@ On 문서 묶음의 한 갈래입니다 · 별과 새 소식은 [본 저장소](
 
 </div>
 
+**기관 내부·민감한 문서는 [내 PC 판](https://github.com/on-munseo/on-local)으로** — `npx -y on-munseo-local` 하나로 Claude 데스크톱·Claude Code·Cursor 에 붙고, 읽기·공문서 만들기·서식 채우기·결재 전 점검·개인정보 가리기·쪽 그림을 이 컴퓨터 안에서 합니다. 프로그램이 인터넷을 쓰지 않아 문서가 컴퓨터 밖으로 나가지 않습니다. *Internal documents: use the offline MCP server `npx -y on-munseo-local` — no network use, documents stay on your computer.*
+
+
 한글(HWP·HWPX·HML)·PDF·워드·엑셀·파워포인트 문서를 받아 글과 표를 마크다운으로 돌려줍니다. 합친 칸·표 안 표는 HTML 표로 주고, 각주·글머리표·문단 번호·굵게까지 살립니다. 꺼내기는 AI(언어 모델) 없이 규칙으로 합니다. 글자 인식(PDF 그림 속 글은 기본으로 가볍게, 스캔·사진은 열쇠로 `ocr: true` 를 켬)처럼 서버 CPU 의 작은 모델을 쓰는 곳도 있지만, 문서를 바깥 AI 회사로 보내지 않습니다.
 
 이 저장소에는 연결 안내와 설정 파일(플러그인의 작은 띄우개 하나 포함)만 있습니다(웹 화면 없음 — 화면에서 쓰려면 [On 문서 웹 편집기](https://onmunseo.kr/app/)). 서비스의 엔진·서버 코드는 공개하지 않습니다.
