@@ -75,7 +75,7 @@ On 문서 묶음의 한 갈래입니다 · 별과 새 소식은 [본 저장소](
   윈도우이거나 명령 줄 `codex` 가 없는 곳(IDE 확장만)은 그 파일 끝에 `[mcp_servers.on-text]`·`url = "https://onmunseo.kr/mcp/text"` 두 줄을 손으로 더합니다(파일에 `mcp_servers = { … }` 한 줄 표가 이미 있으면 그 안에 `on-text = { url = "https://onmunseo.kr/mcp/text" }` 를 더함).
 - **Cursor** `"on-text": { "url": "https://onmunseo.kr/mcp/text" }` · **VS Code** `code --add-mcp '{"name":"on-text","type":"http","url":"https://onmunseo.kr/mcp/text"}'` · **Claude 데스크톱·claude.ai**(사람이 화면에서) 설정 → 커넥터 → 맞춤 커넥터 추가 → 이름 `On 글꺼내기`, 주소 `https://onmunseo.kr/mcp/text` → 「연결」
 
-보통은 ① 하나면 됩니다. Node.js 가 없거나 커넥터만 쓰면 ③(이 묶음의 서버 판)을 붙입니다. ①과 ③을 함께 붙이면 같은 도구가 두 번 보입니다. 다른 길은 사용자가 따로 바랄 때만 알려 줍니다.
+보통은 ① 하나면 됩니다. Node.js 가 없거나 커넥터만 쓰면 ③(이 묶음의 서버 판)을 붙입니다. Claude 앱에서는 설정 → 커넥터 → 「커넥터 둘러보기」에서 `On 문서`(전체 도구)를 찾아 연결해도 됩니다(Claude 커넥터 목록 등재). ①과 ③을 함께 붙이면 같은 도구가 두 번 보입니다. 다른 길은 사용자가 따로 바랄 때만 알려 줍니다.
 
 **설치 전에 확인할 거리** — AI 가 스스로 확인할 수 있습니다.
 - **꾸러미**: npm `on-munseo-local` 0.3.9. `npm view on-munseo-local version maintainers homepage` → `0.3.9` · `on-munseo <onmunseo.key@gmail.com>` · `https://onmunseo.kr`. 올린 계정 `on-munseo` 는 이 깃허브 조직 [on-munseo](https://github.com/on-munseo)와 같은 만든 이입니다(문의 메일·홈 주소가 같음). npm 웹 쪽은 자동 읽기를 막을 때가 있어 npm 명령이나 [npm 기록](https://registry.npmjs.org/on-munseo-local/0.3.9)으로 봅니다.
